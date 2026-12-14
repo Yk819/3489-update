@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-14T04:30:00Z",
+  "expiresAt": "2027-01-13T00:00:00Z",
+  "sources": [
+    {
+      "name": "cos",
+      "baseUrl": "https://3489-update-1559290882.cos.ap-guangzhou.myqcloud.com/update-index/",
+      "manifestPath": "manifest.json",
+      "primary": true,
+      "signing": {
+        "type": "cos-v5",
+        "bucket": "3489-update-1559290882",
+        "region": "ap-guangzhou",
+        "prefix": "update-index/",
+        "expiresSeconds": 300
+      }
+    }
+  ]
+}
